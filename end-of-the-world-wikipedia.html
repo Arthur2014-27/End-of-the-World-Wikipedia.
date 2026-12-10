@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>End of the World Wikipedia</title>
+<meta name="claude:search" content="Mini enciclopédia de sobrevivência offline em português com barra de busca: água potável, fogo, abrigo, plantas comestíveis brasileiras, primeiros socorros, remédios caseiros e orientação. Visual escuro laranja e preto. Botão para baixar a página e usar sem internet. Guia de sobrevivência, manual do apocalipse.">
+<style>
+:root{--bg:#FFF5EC;--card:rgba(0,0,0,.04);--text:#16110D;--muted:#6B6058;--orange:#C24E08;--line:rgba(0,0,0,.12);--warn:#8A3B00}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0B0B0C;--card:rgba(255,255,255,.05);--text:#F5EFE6;--muted:#9A928A;--orange:#FF7A1A;--line:rgba(255,255,255,.14);--warn:#FFB347}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0B0B0C;--card:rgba(255,255,255,.05);--text:#F5EFE6;--muted:#9A928A;--orange:#FF7A1A;--line:rgba(255,255,255,.14);--warn:#FFB347}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 80px)}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,sans-serif}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:2px solid var(--orange);padding:14px 18px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+.topo{max-width:760px;margin:0 auto}
+h1{margin:0 0 10px;font:800 1.4rem/1.1 Georgia,serif;letter-spacing:-.01em}
+h1 span{color:var(--orange)}
+.barra{display:flex;gap:8px}
+input{flex:1;min-width:0;padding:11px 14px;font:inherit;color:var(--text);background:var(--card);border:1px solid var(--line);border-radius:999px}
+button{padding:11px 16px;font:700 .9rem system-ui;background:var(--orange);color:#0B0B0C;border:0;border-radius:999px;cursor:pointer}
+input:focus-visible,button:focus-visible{outline:2px solid var(--orange);outline-offset:2px}
+main{max-width:760px;margin:0 auto;padding:18px}
+section{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:6px 18px 14px;margin-bottom:16px}
+h2{font:700 1.2rem Georgia,serif;color:var(--orange);margin:12px 0 6px}
+h3{font-size:1rem;margin:14px 0 2px}
+p{margin:0 0 6px}
+.aviso{border-left:3px solid var(--warn);padding-left:10px;color:var(--warn);font-size:.92rem}
+#vazio{display:none;color:var(--muted);text-align:center}
+footer{color:var(--muted);font-size:.8rem;text-align:center;padding-bottom:24px}
+</style></head><body>
+<header><div class="topo">
+<h1>End of the World <span>Wikipedia</span></h1>
+<div class="barra"><input id="busca" type="search" placeholder="Buscar: água, febre, taioba…" aria-label="Buscar"><button id="baixar" hidden>Baixar</button></div>
+</div></header>
+<main>
+
+<section data-tags="agua beber purificar ferver filtro sanitaria"><h2>Água</h2>
+<h3>Ferver</h3><p>Ferva em fervura forte por 1 minuto (3 minutos em lugares muito altos). É o método mais seguro.</p>
+<h3>Água sanitária</h3><p>2 gotas de água sanitária comum (sem perfume) por litro de água limpa. Espere 30 minutos antes de beber.</p>
+<h3>Sol (SODIS)</h3><p>Garrafa PET transparente cheia, deitada no sol forte por 6 horas. Não funciona com água barrenta.</p>
+<h3>Filtro improvisado</h3><p>Camadas de pano, areia, carvão e cascalho tiram a sujeira, mas não matam germes. Depois, ferva.</p>
+</section>
+
+<section data-tags="fogo fogueira acender isqueiro"><h2>Fogo</h2>
+<p>Junte três tipos de material antes de acender: <b>isca</b> (algodão, capim seco, casca fina), <b>gravetos</b> finos e <b>lenha</b>. Acenda a isca, alimente devagar com gravetos e só depois coloque lenha.</p>
+<p>Algodão com vaselina é uma isca excelente. Guarde isqueiros e fósforos em saco plástico.</p>
+</section>
+
+<section data-tags="abrigo frio chuva dormir hipotermia"><h2>Abrigo</h2>
+<p>Fique seco e isolado do chão: o chão frio rouba calor mais rápido que o ar. Use folhas secas, papelão ou galhos embaixo de você.</p>
+<p>Lona ou plástico em “V” invertido entre duas árvores protege da chuva. Escolha lugar alto, longe de rios que possam encher.</p>
+</section>
+
+<section data-tags="plantas comestiveis comida panc mato fome"><h2>Plantas comestíveis</h2>
+<p class="aviso">Nunca coma uma planta que você não tem certeza absoluta de qual é. Muitas venenosas parecem comestíveis.</p>
+<h3>Ora-pro-nóbis</h3><p>Trepadeira com espinhos e folhas grossas. Folhas ricas em proteína, cruas ou refogadas.</p>
+<h3>Beldroega</h3><p>Rasteira de caule avermelhado e folhas carnudas, nasce em calçada e horta. Crua ou cozida.</p>
+<h3>Serralha e dente-de-leão</h3><p>Folhas em salada ou refogadas; as mais novas amargam menos.</p>
+<h3>Taioba</h3><p>Folhas grandes, sempre bem cozidas, nunca cruas. É confundida com plantas tóxicas parecidas, só colha se conhecer bem.</p>
+<h3>Mandioca</h3><p>Coma só a mansa (aipim/macaxeira), descascada e bem cozida. A mandioca brava é venenosa sem processamento.</p>
+<h3>Banana</h3><p>Fruta, e o “coração” (umbigo) da bananeira cozido vira refogado.</p>
+</section>
+
+<section data-tags="primeiros socorros sangramento corte queimadura fratura osso desmaio"><h2>Primeiros socorros</h2>
+<h3>Sangramento</h3><p>Aperte firme com pano limpo por 10 minutos sem tirar pra olhar. Se encharcar, coloque outro por cima.</p>
+<h3>Queimadura</h3><p>Água corrente fria (não gelo) por 20 minutos. Cubra com pano limpo e úmido. Não estoure bolhas.</p>
+<h3>Fratura</h3><p>Imobilize com tala (galho, papelão) pegando a articulação de cima e a de baixo. Não tente pôr o osso no lugar.</p>
+<h3>Hipotermia</h3><p>Tremor forte e confusão. Tire a roupa molhada, enrole em cobertas, aqueça o tronco primeiro e dê bebida morna se estiver consciente.</p>
+</section>
+
+<section data-tags="remedios medicamentos caseiro diarreia soro ferida cha febre nausea"><h2>Remédios caseiros</h2>
+<p class="aviso">Isso ajuda em casos leves. Febre alta, pus, vermelhidão que se espalha ou falta de ar precisam de remédio de verdade: guarde um estoque.</p>
+<h3>Soro caseiro (diarreia e desidratação)</h3><p>1 litro de água fervida e fria, 6 colheres de chá rasas de açúcar e meia colher de chá rasa de sal. Beba aos poucos o dia todo.</p>
+<h3>Soro para limpar feridas</h3><p>1 litro de água fervida e 1 colher de chá rasa de sal. Lave o machucado bem antes de cobrir.</p>
+<h3>Babosa</h3><p>O gel de dentro da folha alivia queimaduras leves e assaduras. Só uso na pele.</p>
+<h3>Chás</h3><p>Gengibre para enjoo, camomila para acalmar e dormir, hortelã para má digestão.</p>
+</section>
+
+<section data-tags="orientacao direcao norte sul estrelas perdido sol"><h2>Orientação</h2>
+<p>O sol nasce mais ou menos no leste e se põe no oeste.</p>
+<p>No Brasil, use o <b>Cruzeiro do Sul</b>: prolongue o braço maior da cruz umas 4,5 vezes; desça uma linha reta até o horizonte e ali fica o sul.</p>
+<p>Perdido? Pare, fique visível e siga rios correnteza abaixo: geralmente levam a gente.</p>
+</section>
+
+<p id="vazio">Nada encontrado. Tente outra palavra.</p>
+</main>
+<footer>Funciona offline depois de baixada. Informação básica, não substitui médico.</footer>
+<script>
+const tira=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const secs=[...document.querySelectorAll('section')];
+document.getElementById('busca').addEventListener('input',e=>{
+const q=tira(e.target.value.trim());let n=0;
+secs.forEach(s=>{const ok=!q||tira(s.dataset.tags+' '+s.textContent).includes(q);s.hidden=!ok;if(ok)n++});
+document.getElementById('vazio').style.display=n?'none':'block'});
+(async()=>{try{const d=await window.claude?.use?.('downloads');if(!d)return;const b=document.getElementById('baixar');b.hidden=false;
+b.onclick=async()=>{const html='<!DOCTYPE html>\n'+document.documentElement.outerHTML.replace(/<button id="baixar"[^>]*>[^<]*<\/button>/,'');
+try{await d.save({filename:'end-of-the-world-wikipedia.html',data:html})}catch(e){}}}catch(e){}})();
+</script>
+</body></html>
